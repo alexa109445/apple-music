@@ -11,7 +11,7 @@ import PlayerMobile from "./componenti/PlayerMobile";
 
 function App() {
   return (<>
-     
+     <PlayerDesktop></PlayerDesktop>
     <div className="bg-dark text-white min-vh-100 d-flex flex-column">
       <IntestazioneMobile />
       <div className="d-flex flex-grow-1">

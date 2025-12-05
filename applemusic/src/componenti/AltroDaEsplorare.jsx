@@ -1,31 +1,65 @@
-import React from "react";
-import { Container, Row, Col, Button } from "react-bootstrap";
-import "../index.css";
 
-const categorie = [
-  "Esplora per genere",
-  "Decenni",
-  "Attività e stati d’animo",
-  "Worldwide",
-  "Classifiche",
-  "Audio spaziale",
-  "Video musicali",
-  "Nuovi artisti",
-  "Hit del passato"
-];
+import { Container, Row, Col, Button } from "react-bootstrap";
 
 function AltroDaEsplorare() {
   return (
     <Container className="mt-4">
-      <h5 className="text-white mb-3">Altro da esplorare</h5>
+      <h5 className="mb-3 text-white">Altro da esplorare</h5>
+
       <Row className="g-3">
-        {categorie.map((categoria, idx) => (
-          <Col xs={12} md={4} key={idx}>
-            <Button variant="dark" className="btn-altro w-100 text-start">
-              {categoria} <span className="float-end">›</span>
-            </Button>
-          </Col>
-        ))}
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Esplora per genere <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Decenni <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Attività e stati d’animo <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Worldwide <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Classifiche <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Audio spaziale <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Video musicali <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Nuovi artisti <span className="float-end">›</span>
+          </Button>
+        </Col>
+
+        <Col xs={12} md={4}>
+          <Button variant="dark" className="w-100 text-start text-danger">
+            Hit del passato <span className="float-end">›</span>
+          </Button>
+        </Col>
       </Row>
     </Container>
   );
