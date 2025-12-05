@@ -1,4 +1,5 @@
 
+/*DEsktop bar*/
 .sidebar {
   background-color: #111;        
   width: 200px;                 
@@ -29,7 +30,7 @@
   transform: translateX(4px);     
 }
 
-
+/*mobile header*/
 
 .header-mobile {
   background-color: #111;    
@@ -56,4 +57,27 @@
   font-size: 16px;
   font-weight: 500;
   color: #ff2d55;            
+}
+
+
+
+/*Banner novità*/
+
+.banner-wrapper img {
+  width: 100%;
+  border-radius: 12px;      
+  display: block;
+}
+
+.banner-grande {
+  height: 250px;          
+  object-fit: cover;      
+  border-radius: 12px;
+}
+
+.titolo-sezione {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 30px;
+  margin-bottom: 20px;
 }
