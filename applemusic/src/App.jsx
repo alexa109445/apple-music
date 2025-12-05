@@ -2,7 +2,8 @@ import BarraLaterale from './components/BarraLaterale'
 import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css'
 import IntestazioneMobile from './components/IntestazioneMobile';
-import BannerNovita from './components/BannerNovita';
+import BannerNovita from './sezioniStatiche/BannerNovita';
+import NuoviEpisodiRadio from './sezioniStatiche/NuoviEpisodiRadio';
 
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
 <BarraLaterale></BarraLaterale>
 <IntestazioneMobile></IntestazioneMobile>
 <BannerNovita></BannerNovita>
+<NuoviEpisodiRadio></NuoviEpisodiRadio>
 </>
   )
 }
