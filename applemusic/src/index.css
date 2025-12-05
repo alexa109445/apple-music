@@ -102,3 +102,23 @@
   transform: scale(1.05); 
 }
 
+
+/*Nuove canzoni*/
+/* --- CARDS NUOVE USCITE --- */
+.card-canzone {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.card-canzone:hover {
+  transform: scale(1.05);
+}
+
+.titolo-sezione {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}

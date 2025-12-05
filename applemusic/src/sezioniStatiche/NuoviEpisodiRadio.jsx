@@ -10,16 +10,16 @@ function NuoviEpisodiRadio() {
             </div>
 
             <div className="col-6 col-ms-3 mb-3">
-                <img src={Immagine3} className="card-episdio" />
+                <img src={Immagine3} className="card-episdio" width={140} height={80} />
             </div>
             <div className="col-6 col-ms-3 mb-3">
-                <img src={Immagine4} className="card-episdio" />
+                <img src={Immagine4} className="card-episdio"width={140} height={80}  />
             </div>
             <div className="col-6 col-ms-3 mb-3">
-                <img src={Immagine5} className="card-episdio" />
+                <img src={Immagine5} className="card-episdio" width={140} height={80} />
             </div>
             <div className="col-6 col-ms-3 mb-3">
-                <img src={Immagine6} className="card-episdio" />
+                <img src={Immagine6} className="card-episdio" width={140} height={80} />
             </div>
 
         </>
