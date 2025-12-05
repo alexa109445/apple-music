@@ -20,13 +20,40 @@
 }
 
 .sidebar a.nav-link {
-  color: white !important;
   font-size: 16px;
   padding: 6px 0;
   transition: 0.2s ease;
 }
 
-.sidebar a.nav-link:hover {
-  color: #ff2d55 !important;     
+.sidebar a.nav-link:hover {   
   transform: translateX(4px);     
+}
+
+
+
+.header-mobile {
+  background-color: #111;    
+  padding: 15px 20px;       
+  height: 55px;             
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #222; 
+}
+
+.header-mobile div:first-child {
+  font-size: 22px;           
+}
+
+
+.header-mobile strong {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.header-mobile div:last-child {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ff2d55;            
 }
