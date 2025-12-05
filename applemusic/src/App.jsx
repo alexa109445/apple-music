@@ -1,34 +1,34 @@
 
-import BarraLaterale from "./components/BarraLaterale";
-import IntestazioneMobile from "./components/IntestazioneMobile";
-import BannerNovita from "./sezioniStatiche/BannerNovita";
-import NuoveUscite from "./components/NuoveUscite";
-import NuoviEpisodiRadio from "./sezioniStatiche/NuoviEpisodiRadio";
-import { Container, Row, Col } from "react-bootstrap";
-import Footer from "./components/Footer";
+import BarraLaterale from "./componenti/BarraLaterale";
+import IntestazioneMobile from "./componenti/IntestazioneMobile";
+import BannerNovita from "./componenti/BannerNovita";
+import NuoviEpisodiRadio from "./componenti/NuoviEpisodiRadio";
+import NuoveUscite from "./componenti/NuoveUscite";
+import AltroDaEsplorare from "./componenti/AltroDaEsplorare";
+import Footer from "./componenti/Footer";
+import PlayerDesktop from "./componenti/PlayerDesktop";
+import PlayerMobile from "./componenti/PlayerMobile";
 
 function App() {
-  return (
-    <div className="App">
-      <BarraLaterale />
-      <div className="main-content" style={{ marginLeft: "200px" }}>
-        <IntestazioneMobile />
-        <Container fluid className="mt-3">
+  return (<>
+     
+    <div className="bg-dark text-white min-vh-100 d-flex flex-column">
+      <IntestazioneMobile />
+      <div className="d-flex flex-grow-1">
+        <div className="d-none d-md-block">
+          <BarraLaterale />
+        </div>
+        <main className="flex-grow-1 p-3 pb-5">
           <BannerNovita />
-        </Container>
-
-        <Container fluid>
-          <NuoveUscite />
-        </Container>
-
-        <Container fluid>
           <NuoviEpisodiRadio />
-        </Container>
-        <Container>
- <Footer></Footer>
- </Container>
+          <NuoveUscite />
+          <AltroDaEsplorare />
+          <Footer />
+        </main>
       </div>
+      <PlayerMobile />
     </div>
+    </>
   );
 }
 

@@ -1,73 +1,4 @@
-/* --- SIDEBAR DESKTOP --- */
-.sidebar {
-  background-color: #111;
-  width: 200px;
-  height: 100vh;
-  position: fixed;
-  top: 0;
-  left: 0;
-  padding: 25px 20px;
-  flex-direction: column;
-}
 
-.sidebar h4 {
-  color: white;
-  font-weight: 600;
-  margin-bottom: 35px;
-  font-size: 22px;
-}
-
-.sidebar a.nav-link {
-  color: white !important;
-  font-size: 16px;
-  padding: 6px 0;
-  transition: 0.2s ease;
-}
-
-.sidebar a.nav-link:hover {
-  color: #ff2d55 !important;
-  transform: translateX(4px);
-}
-
-/* --- TOPBAR MOBILE --- */
-.header-mobile {
-  background-color: #111;
-  padding: 15px 20px;
-  height: 55px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #222;
-}
-
-.header-mobile div:first-child {
-  font-size: 22px;
-}
-
-.header-mobile strong {
-  font-size: 18px;
-  font-weight: 600;
-}
-
-.header-mobile div:last-child {
-  font-size: 16px;
-  font-weight: 500;
-  color: #ff2d55;
-}
-
-/* --- BANNER NOVITA --- */
-.banner-wrapper img {
-  width: 100%;
-  border-radius: 12px;
-  display: block;
-  object-fit: cover;
-}
-
-.banner-grande {
-  height: 250px;
-}
-
-/* --- NUOVE USCITE --- */
 .card-canzone {
   width: 100%;
   border-radius: 12px;
@@ -79,49 +10,29 @@
   transform: scale(1.05);
 }
 
-.titolo-sezione {
-  font-size: 24px;
-  font-weight: 700;
-  margin-bottom: 20px;
-  color: white;
-}
-
-/* --- NUOVI EPISODI RADIO --- */
-.card-episodio {
-  width: 100%;
-  border-radius: 12px;
-  object-fit: cover;
-  transition: transform 0.2s;
-}
-
-.card-episodio:hover {
-  transform: scale(1.05);
-}
-
-.nuovi-episodi-titolo {
-  font-size: 24px;
-  font-weight: 700;
-  margin-top: 30px;
-  margin-bottom: 20px;
-  color: white;
-}
-
-.footer {
+.player-desktop, .player-mobile {
   background-color: #111;
-  font-size: 12px;
-  color: #999;
-  border-top: 1px solid #222;
+  color: white;
+  font-size: 14px;
 }
 
-.footer .divider {
-  margin: 0 5px;
-  color: #444;
+
+.player-desktop {
+  position: fixed;
+  bottom: 0;
+  left: 200px;
+  right: 0;
+  height: 70px;
+  background-color: #111;
+  z-index: 1000;
 }
 
-.footer span {
-  cursor: pointer;
-}
-
-.footer span:hover {
-  color: #ff2d55;
+.player-mobile {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background-color: #111;
+  z-index: 1000;
 }

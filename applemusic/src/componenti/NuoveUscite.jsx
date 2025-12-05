@@ -7,17 +7,17 @@ function NuoveUscite() {
   useEffect(() => {
     fetch("https://striveschool-api.herokuapp.com/api/deezer/search?q=arianagrande")
       .then(res => res.json())
-      .then(data => setCanzoni(data.data))
+      .then(data => setCanzoni(data.data.slice(0, 12)))
       .catch(err => console.error(err));
   }, []);
 
   return (
     <div className="mt-4">
-      <h4 className="titolo-sezione">Nuove Uscite</h4>
-      <Row>
-        {canzoni.map((canzone, index) => (
-          <Col xs={6} md={3} lg={2} className="mb-3" key={index}>
-            <Card className="bg-dark text-white border-0">
+      <h4 className="titolo-sezione mb-3">Nuove Uscite Ariana Grande›</h4>
+      <Row className="g-3">
+        {canzoni.map((canzone, i) => (
+          <Col xs={6} md={3} lg={2} key={i}>
+            <Card className="bg-dark text-white border-0 h-100">
               <Card.Img variant="top" src={canzone.album.cover_medium} className="card-canzone" />
               <Card.Body className="p-2">
                 <Card.Title className="mb-1" style={{ fontSize: "14px" }}>{canzone.title}</Card.Title>
@@ -30,4 +30,5 @@ function NuoveUscite() {
     </div>
   );
 }
-export default NuoveUscite
+
+export default NuoveUscite;
