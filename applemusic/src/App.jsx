@@ -5,6 +5,7 @@ import BannerNovita from "./sezioniStatiche/BannerNovita";
 import NuoveUscite from "./components/NuoveUscite";
 import NuoviEpisodiRadio from "./sezioniStatiche/NuoviEpisodiRadio";
 import { Container, Row, Col } from "react-bootstrap";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -23,7 +24,9 @@ function App() {
         <Container fluid>
           <NuoviEpisodiRadio />
         </Container>
-
+        <Container>
+ <Footer></Footer>
+ </Container>
       </div>
     </div>
   );

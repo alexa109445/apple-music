@@ -1,110 +1,73 @@
-
-/*DEsktop bar*/
+/* --- SIDEBAR DESKTOP --- */
 .sidebar {
-  background-color: #111;        
-  width: 200px;                 
-  height: 100vh;                   
+  background-color: #111;
+  width: 200px;
+  height: 100vh;
   position: fixed;
   top: 0;
   left: 0;
-  display: flex;
+  padding: 25px 20px;
   flex-direction: column;
-  padding: 25px 20px;        
 }
-
 
 .sidebar h4 {
   color: white;
   font-weight: 600;
-  margin-bottom: 35px;          
-  font-size: 22px;                 
+  margin-bottom: 35px;
+  font-size: 22px;
 }
 
 .sidebar a.nav-link {
+  color: white !important;
   font-size: 16px;
   padding: 6px 0;
   transition: 0.2s ease;
 }
 
-.sidebar a.nav-link:hover {   
-  transform: translateX(4px);     
+.sidebar a.nav-link:hover {
+  color: #ff2d55 !important;
+  transform: translateX(4px);
 }
 
-/*mobile header*/
-
+/* --- TOPBAR MOBILE --- */
 .header-mobile {
-  background-color: #111;    
-  padding: 15px 20px;       
-  height: 55px;             
+  background-color: #111;
+  padding: 15px 20px;
+  height: 55px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #222; 
+  border-bottom: 1px solid #222;
 }
 
 .header-mobile div:first-child {
-  font-size: 22px;           
+  font-size: 22px;
 }
-
 
 .header-mobile strong {
   font-size: 18px;
   font-weight: 600;
 }
 
-
 .header-mobile div:last-child {
   font-size: 16px;
   font-weight: 500;
-  color: #ff2d55;            
+  color: #ff2d55;
 }
 
-
-
-/*Banner novità*/
-
+/* --- BANNER NOVITA --- */
 .banner-wrapper img {
   width: 100%;
-  border-radius: 12px;      
+  border-radius: 12px;
   display: block;
+  object-fit: cover;
 }
 
 .banner-grande {
-  height: 250px;          
-  object-fit: cover;      
-  border-radius: 12px;
+  height: 250px;
 }
 
-.titolo-sezione {
-  font-size: 24px;
-  font-weight: 700;
-  margin-top: 30px;
-  margin-bottom: 20px;
-}
-/* Episodi rado*/
-
-.nuovi-episodi-titolo {
-  font-size: 24px;
-  font-weight: 700;
-  margin-top: 30px;
-  margin-bottom: 20px;
-  color: white;
-}
-
-.card-episodio {
-  width: 100%;
-  border-radius: 12px;     
-  display: block;
-  object-fit: cover;        
-  transition: transform 0.2s; }
-
-.card-episodio:hover {
-  transform: scale(1.05); 
-}
-
-
-/*Nuove canzoni*/
-/* --- CARDS NUOVE USCITE --- */
+/* --- NUOVE USCITE --- */
 .card-canzone {
   width: 100%;
   border-radius: 12px;
@@ -121,4 +84,44 @@
   font-weight: 700;
   margin-bottom: 20px;
   color: white;
+}
+
+/* --- NUOVI EPISODI RADIO --- */
+.card-episodio {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.card-episodio:hover {
+  transform: scale(1.05);
+}
+
+.nuovi-episodi-titolo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.footer {
+  background-color: #111;
+  font-size: 12px;
+  color: #999;
+  border-top: 1px solid #222;
+}
+
+.footer .divider {
+  margin: 0 5px;
+  color: #444;
+}
+
+.footer span {
+  cursor: pointer;
+}
+
+.footer span:hover {
+  color: #ff2d55;
 }
