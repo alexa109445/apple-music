@@ -1,0 +1,32 @@
+
+.sidebar {
+  background-color: #111;        
+  width: 200px;                 
+  height: 100vh;                   
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 20px;        
+}
+
+
+.sidebar h4 {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 35px;          
+  font-size: 22px;                 
+}
+
+.sidebar a.nav-link {
+  color: white !important;
+  font-size: 16px;
+  padding: 6px 0;
+  transition: 0.2s ease;
+}
+
+.sidebar a.nav-link:hover {
+  color: #ff2d55 !important;     
+  transform: translateX(4px);     
+}

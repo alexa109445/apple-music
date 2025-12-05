@@ -1,6 +1,5 @@
 import { Nav} from "react-bootstrap";
-import "./BarraLaterale.css";
-
+import "../index.css";
 function BarraLaterale() {
     return (
         <div className="sidebar d-none d-md-flex flex-column p-3">
